@@ -1,0 +1,55 @@
+const features = [
+  ["01", "Your people", "Follow people and find communities around shared interests."],
+  ["02", "Real conversations", "Private and group messaging designed around user privacy."],
+  ["03", "A place to share", "Posts, photos and short videos with meaningful controls."]
+];
+
+export default function HomePage() {
+  return (
+    <main className="shell">
+      <nav className="nav">
+        <a className="brand" href="/" aria-label="KNOX CONNECT home">
+          <span className="brand-mark">K</span>
+          <span>KNOX <b>CONNECT</b></span>
+        </a>
+        <span className="nav-status"><i /> THE NETWORK STARTS HERE</span>
+      </nav>
+
+      <section className="hero">
+        <p className="eyebrow">A NEW WAY TO CONNECT</p>
+        <h1>Your world.<br /><span>Your connection.</span></h1>
+        <p className="intro">
+          A social space to share ideas, keep in touch and build communities.
+          Made for meaningful connections.
+        </p>
+        <div className="hero-actions">
+          <a className="primary" href="#features">Explore the platform <span>↗</span></a>
+          <span className="launch-note">FOUNDATION BUILD · v0.1</span>
+        </div>
+        <div className="orb orb-one" />
+        <div className="orb orb-two" />
+      </section>
+
+      <section className="features" id="features">
+        <div className="section-heading">
+          <p className="eyebrow">BUILT AROUND PEOPLE</p>
+          <h2>One place to <span>connect.</span></h2>
+        </div>
+        <div className="feature-grid">
+          {features.map(([number, title, description]) => (
+            <article className="feature-card" key={number}>
+              <span className="feature-number">{number}</span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <footer>
+        <span>© {new Date().getFullYear()} KNOX CONNECT</span>
+        <span>CONNECT WITH PURPOSE.</span>
+      </footer>
+    </main>
+  );
+}
