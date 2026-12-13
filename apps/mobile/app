@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "KNOX CONNECT",
+    "slug": "knox-connect",
+    "scheme": "knoxconnect",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.knox.connect"
+    },
+    "android": {
+      "package": "com.knox.connect"
+    }
+  }
+}
