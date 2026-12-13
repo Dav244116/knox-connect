@@ -1,0 +1,21 @@
+export type UserId = string;
+export type PostId = string;
+
+export interface PublicProfile {
+  id: UserId;
+  username: string;
+  displayName: string;
+  avatarUrl: string | null;
+  bio: string | null;
+  createdAt: string;
+}
+
+export interface SocialPost {
+  id: PostId;
+  authorId: UserId;
+  body: string;
+  mediaUrl: string | null;
+  createdAt: string;
+}
+
+export type Visibility = "public" | "followers" | "private";
